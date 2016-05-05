@@ -8,7 +8,7 @@ This guide discusses how to declare React components in the Nuclide codebase.
 * Type props using a Flow type
 * Default their values using static `defaultProps`
 * Bind events in the constructor
-* Use `PureRenderMixin` (as much as possible!) //within// `shouldComponentUpdate`
+* Use `PureRenderMixin` (as much as possible!) *within* `shouldComponentUpdate`
 
 ## Simple Example
 
