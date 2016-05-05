@@ -32,7 +32,7 @@
 
 ### Debugging
 
-* Logging
+* [[Logging | Logging]]
 
 ***
 
