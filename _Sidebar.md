@@ -24,6 +24,8 @@
 
 ### Atom
 
+* [[Hacking on Atom Core | Hacking on Atom Core]]
+
 ***
 
 ### Debugging
