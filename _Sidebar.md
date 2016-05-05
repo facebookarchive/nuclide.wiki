@@ -33,6 +33,7 @@
 ### Debugging
 
 * [[Logging | Logging]]
+* Nuclide Service Monitor
 
 ***
 
