@@ -8,6 +8,7 @@
 * [[Design Patterns | Design Patterns]]
 * [[Writing Packages | Writing Packages]]
 * [[React Components | React Components]]
+* [[Remote Nuclide Services | Remote Nuclide Services]]
 * [[Using Observables | Using Observables]]
 
 ***
