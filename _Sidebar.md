@@ -25,6 +25,7 @@
 ### Atom
 
 * [[Hacking on Atom Core | Hacking on Atom Core]]
+* [[Working with the Atom API | Working with the Atom API]]
 
 ***
 
