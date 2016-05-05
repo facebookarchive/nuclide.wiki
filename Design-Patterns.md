@@ -10,7 +10,7 @@ In general, exceptions should only be thrown for bugs in nuclide code. For examp
 
 Avoid polling for a condition to occur with setTimeout. Polling is inefficient and error prone.
 
-Prefer to get notified of the condition using Promise completion, or an event notification. The [[`EventEmitter.once` | https://nodejs.org/api/events.html#events_emitter_once_event_listener ]] API is handy for one time notifications. If you can't find the event you need add it.
+Prefer to get notified of the condition using Promise completion, or an event notification. The [[EventEmitter.once | https://nodejs.org/api/events.html#events_emitter_once_event_listener ]] API is handy for one time notifications. If you can't find the event you need add it.
 
 ## Subscribe to the Right Events
 
