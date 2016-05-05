@@ -16,6 +16,7 @@
 
 ### Focus Areas
 
+[[Developing the Debugger | Developing the Debugger]]
 ***
 
 ### Testing
