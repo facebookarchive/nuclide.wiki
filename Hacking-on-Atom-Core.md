@@ -1,4 +1,4 @@
-Sometimes we need to upstream changes to Atom itself, so it is important to know how to work on it.
+**Sometimes we need to upstream changes to Atom itself, so it is important to know how to work on it.**
 
 Fortunately, working on Atom core has a fast edit/refresh cycle just like hacking on Atom itself if you have it set up correctly.
 
