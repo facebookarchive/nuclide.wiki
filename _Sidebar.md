@@ -32,6 +32,8 @@
 
 ### Debugging
 
+* Logging
+
 ***
 
 ### Tips
