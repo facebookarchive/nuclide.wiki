@@ -5,6 +5,7 @@
 
 ### Coding Practices
 * [[Welcome to JavaScript | Welcome to JavaScript]]
+* [[Design Patterns | Design Patterns]]
 
 ***
 
