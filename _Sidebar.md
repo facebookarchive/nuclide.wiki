@@ -1,6 +1,6 @@
 Contributing to Nuclide
 
-### Development Environment Setup
+### Development Env Setup
 
 ***
 
