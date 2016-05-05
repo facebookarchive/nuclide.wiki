@@ -11,7 +11,7 @@ We have a handy script to create a new Node/Atom package:
 ~/Nuclide/scripts/dev/create_package <package-name>
 ```
 
-This will create `~/Nuclide/pkg/nuclide/<package-name>` and the associated files.
+This will create `~/Nuclide/pkg/<package-name>` and the associated files.
 
 ## Developing a Package
 
@@ -19,7 +19,7 @@ In general, once you have run `Nuclide/scripts/dev/setup`, you can edit `.js` fi
 
 ### Differences between Atom and Node Packages
 
-(See [[`Tools/Nuclide/pkg/README.md` | https://github.com/facebook/nuclide/blob/master/pkg/README.md]] for a detailed explanation on this topic.)
+(See [[Tools/Nuclide/pkg/README.md | https://github.com/facebook/nuclide/blob/master/pkg/README.md]] for a detailed explanation on this topic.)
 
 Most of our packages should be treated as Node packages. Such packages can be `require()`'d directly. By comparison, Atom package activation order is unpredictable, so they do not make for good dependencies.
 
