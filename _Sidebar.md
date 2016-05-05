@@ -1,7 +1,7 @@
 ## Contributing to Nuclide
 
 ### Development Env Setup
-Mac_Setup
+[[Mac | Mac Development Environment Setup]]
 ***
 
 ### Coding Practices
