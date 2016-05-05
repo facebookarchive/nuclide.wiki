@@ -1,3 +1,5 @@
+Use the `logging` package to write debug output.
+
 ## Introduction
 
 We avoid writing logs with `console.log` because it pollutes the JavaScript console. It's fine to use it for local development, but you should remove the calls before committing your code.
