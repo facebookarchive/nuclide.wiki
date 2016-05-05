@@ -5,7 +5,7 @@
 ***
 
 ### Coding Practices
-
+[[Welcome to JavaScript | Welcome to JavaScript]]
 ***
 
 ### Focus Areas
