@@ -22,7 +22,7 @@ The package exposes a service which can be called from another package to start 
 
 ## Backend Development Tips
 
-== Developing your backend with a browser ==
+### Developing your backend with a browser
 
 It's often faster to develop the debugger backend by running //Chrome Dev Tools// from your browser to avoid going through the Nuclide UI.
 
