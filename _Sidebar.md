@@ -24,6 +24,7 @@
 ### Testing
 
 * [[Writing an Integration Test | Writing an Integration Test]]
+* [[Tips for Testing | Tips for Testing]]
 
 ***
 
