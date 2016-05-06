@@ -7,7 +7,7 @@
 * [[Welcome to JavaScript | Welcome to JavaScript]]
 * [[Design Patterns | Design Patterns]]
 * [[Writing Packages | Writing Packages]]
-* Package Activation
+* [[Package Activation | Package Activation]]
 * [[React Components | React Components]]
 * [[Remote Nuclide Services | Remote Nuclide Services]]
 * [[Using Observables | Using Observables]]
