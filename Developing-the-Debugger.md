@@ -2,7 +2,7 @@ The nuclide debugger uses //Chrome Dev Tools// as the client UI, and plugs into 
 
 ## Package Overview
 
-### Frontend (nuclide-debugger)
+### Frontend (nuclide-debugger-atom)
 
 Location: [[pkg/nuclide-debugger-atom/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger-atom/]]
 
