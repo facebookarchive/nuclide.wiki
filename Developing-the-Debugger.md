@@ -4,13 +4,13 @@ The nuclide debugger uses //Chrome Dev Tools// as the client UI, and plugs into 
 
 ### Frontend (nuclide-debugger)
 
-Location: [[pkg/nuclide-debugger/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger/]]
+Location: [[pkg/nuclide-debugger-atom/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger-atom/]]
 
 The atom package which handles the interface and user interactions. Its core function is to load in an atom panel an iframe containing //Chrome Dev Tools// pointed at the websocket of an appropriate backend.
 
 ### Chrome Dev Tools
 
-Location: [[pkg/nuclide-debugger/VendorLib/devtools/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger/VendorLib/devtools/]]
+Location: [[pkg/nuclide-debugger-atom/VendorLib/devtools/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger-atom/VendorLib/devtools/]]
 
 Our copy of //Chrome Dev Tools// is a snapshot of the devtools directory from the Blink repo.
 
@@ -28,7 +28,7 @@ It's often faster to develop the debugger backend by running //Chrome Dev Tools/
 
 1. Starting a webserver to serve the //Chrome Dev Tools// snapshot:
 
-  (cd pkg/nuclide-debugger/VendorLib/devtools/; python -m SimpleHTTPServer)
+  (cd pkg/nuclide-debugger-atom/VendorLib/devtools/; python -m SimpleHTTPServer)
 
 2. Start the backend (here's the lldb backend, connecting to a running app named //Components//):
 
@@ -58,7 +58,7 @@ Error responses are surfaced as client JS errors.
 
   { "method": string, "params": object }
 
-The protocol as understood by our snapshot of //Chrome Dev Tools//: [[pkg/nuclide-debugger/VendorLib/devtools/protocol.json | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger/VendorLib/devtools/protocol.json]]
+The protocol as understood by our snapshot of //Chrome Dev Tools//: [[pkg/nuclide-debugger-atom/VendorLib/devtools/protocol.json | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger-atom/VendorLib/devtools/protocol.json]]
 
 #### Quirks
 
