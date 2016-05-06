@@ -16,7 +16,9 @@
 
 ### Focus Areas
 
-[[Developing the Debugger | Developing the Debugger]]
+* [[Developing the Debugger | Developing the Debugger]]
+* Mercurial Support
+
 ***
 
 ### Testing
