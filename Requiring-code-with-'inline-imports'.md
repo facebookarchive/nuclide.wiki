@@ -34,7 +34,7 @@ function doExpensiveWork(val) {
 };
 ```
 
-The actual implementation preserves all of the behaviors of `import`, including living bindings and allowing circular references. For examples of what the actual output, see https://github.com/facebook/nuclide/tree/master/pkg/nuclide-node-transpiler/spec/fixtures/inline-imports.
+The actual implementation preserves all of the behaviors of `import`, including living bindings and allowing circular references. For examples of the actual output, see https://github.com/facebook/nuclide/tree/master/pkg/nuclide-node-transpiler/spec/fixtures/inline-imports.
 
 ### Transpile
 
