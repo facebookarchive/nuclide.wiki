@@ -6,6 +6,7 @@
 ### Coding Practices
 * [[Welcome to JavaScript | Welcome to JavaScript]]
 * [[Design Patterns | Design Patterns]]
+* [[Using 'inline-imports' | Requiring-code-with-'inline-imports']]
 * [[Writing Packages | Writing Packages]]
 * [[Package Activation | Package Activation]]
 * [[React Components | React Components]]
