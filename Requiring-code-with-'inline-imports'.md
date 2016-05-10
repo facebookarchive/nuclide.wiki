@@ -1,5 +1,3 @@
-# Requiring code with 'inline-imports'
-
 "inline-imports" is a Babel transform that turns `import`s into lazily loaded `require`s. The `require` call is deferred until the imported identifier is referenced. This allows you to write idiomatic code without the performance costs of loading code up-front (I/O, parsing, and executing).
 
 ## Why?
