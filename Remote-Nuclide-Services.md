@@ -174,3 +174,7 @@ The following types can be sent as an argument, or returned as a value from any 
 - Type Aliases defined in the current service file.
   - Must be defined using the syntax `export type AliasName = ...;`
 - Any exported class defined in the current service file.
+
+## Testing
+
+When your new service is used locally, calls to the service are routed to the service implementation directly. There is an option 'Use RPC for Local Services' which will force all local calls to all services to be routed through the RPC marshalling layer. This enables testing a remotable service definition locally which is easier than sync-ing your changes to a remote machine.
