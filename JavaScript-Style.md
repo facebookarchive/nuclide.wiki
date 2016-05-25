@@ -12,7 +12,9 @@ class List<T> {
 }
 ```
 
-## Don't implicitly convert values to Boolean. So:
+## Don't implicitly convert values to Boolean. 
+
+This:
 ```js
 if (x == null) { ... }
 ```
