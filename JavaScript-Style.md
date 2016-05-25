@@ -22,3 +22,5 @@ Not:
 ```js
 if (!x) { ... }
 ```
+
+TODO: Add more rules here ...
