@@ -5,6 +5,7 @@
 
 ### Coding Practices
 * [[Welcome to JavaScript | Welcome to JavaScript]]
+* [[JavaScript Style | JavaScript Style]]
 * [[Design Patterns | Design Patterns]]
 * [[Using 'inline-imports' | Requiring-code-with-'inline-imports']]
 * [[Writing Packages | Writing Packages]]
