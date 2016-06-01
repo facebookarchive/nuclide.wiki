@@ -30,3 +30,8 @@ For debugging your integration test, it is highly recommended that you use the b
 If you want to run all the integration tests locally, then use `./scripts/dev/test --run-integration-tests`.  This is the same command that sandcastle runs.  Typically integration tests have a lot of log-spew which can be safely ignored.
 
 If a test consistently fails for you, check that you have the external dependencies installed on your machine.  For example, if the clang test fails, make sure you have xcode and buck installed on your machine.
+
+### Running Single Tests
+
+* `atom --dev --test path/to/test`
+* `atom --dev --test --v=-3 path/to/test` removes the chromium log noise
