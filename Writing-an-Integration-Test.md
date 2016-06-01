@@ -3,8 +3,9 @@
 There are a few key background points that will be helpful to test-writers:
 
 * Every Nuclide integration test is located in the top-level `spec/` directory.
-* To ensure that each test runs with a clean require-cache and that tests do not create or alter state of the atom global for subsequent tests, the test script used to run integration tests (`./scripts/dev/test --run-integration-tests`) will effectively run `apm test` on each integration test as though it were the only test in the `spec/` directory.  For details on how this is done see: [`2a021bb`](https://github.com/facebook/nuclide/commit/2a021bb99c4ef18e4cc44639c3eae75267537304).  The takeaway is that you should **never** run `apm test` in the top-level `Nuclide/` directory and expect it to run the integration tests correctly.  You should instead use `fdescribe` in your test to only run a single test, or use the test script directly.
+* To ensure that each test runs with a clean require-cache and that tests do not create or alter state of the atom global for subsequent tests, the test script used to run integration tests (`./scripts/dev/test --run-integration-tests`) will effectively run `apm test` on each integration test as though it were the only test in the `spec/` directory.  For details on how this is done see: [`2a021bb`](https://github.com/facebook/nuclide/commit/2a021bb99c4ef18e4cc44639c3eae75267537304).  The takeaway is that you should **never** run `apm test` in the top-level `Nuclide/` directory and expect it to run the integration tests correctly. 
 * Because we don't want to pollute state between tests and `apm test` doesn't do a good job of resetting state, you should **always** have exactly one test per file.  For more details, read the next section: "Writing a Test".
+* To run just one test, perhaps while developing it, use `atom --test` with the specific filename as described [below](#running-single-tests).
 
 ## Writing a Test
 
