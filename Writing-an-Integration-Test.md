@@ -11,7 +11,9 @@ There are a few key background points that will be helpful to test-writers:
 There are a few guidelines to follow for writing integration tests:
 
 * Put your integration test in the top-level `spec/` directory.
-* Only have one test per file.  Essentially, you should have a single `describe`, wrapping a single `it`, containing your integration test.  However, you can have as many `expect`, `waitsFor`, `waitsForPromise`, and `runs` as you need within this `it` call.
+* Generally, only have one test per file. 
+   + Essentially, you should have a single `describe`, wrapping a single `it`, containing your integration test.  However, you can have as many `expect`, `waitsFor`, `waitsForPromise`, and `runs` as you need within this `it` call.
+   + However, you should group related tests that either vary in a few parameters or that follow a common user sequence. For example, a test that moves a pane up, down, back up, left, right, back to the left, etc should be in a __single__ test file.
 * Any test-only code shared between integration tests must be placed under `spec/lib/` to whitelist it from the test isolation logic.
 * Copy the template test `Nuclide/spec/example-integration-spec.js` and fill it in with your desired test contents.
 
