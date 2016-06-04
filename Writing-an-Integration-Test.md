@@ -36,3 +36,4 @@ If a test consistently fails for you, check that you have the external dependenc
 
 * `atom --dev --test path/to/test`
 * `atom --dev --test --v=-3 path/to/test` removes the chromium log noise
+* Run any file in the "Run Package Specs" window (including integration tests) by opening the file and running `require('electron').ipcRenderer.send('run-package-specs', atom.workspace.getActivePaneItem().getPath());`.
