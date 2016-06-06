@@ -18,7 +18,7 @@ Nicholas Zakas is arguably the best JavaScript author out there. He is in the pr
 
 ## ES6 + React
 
-We should be following the patterns described [[here | http://babeljs.io/blog/2015/06/07/react-on-es6-plus/]] instead of using `React.createClass()`. See the [[nuclide/react/]] page for general guidelines and examples.
+We should be following the patterns described [[here | http://babeljs.io/blog/2015/06/07/react-on-es6-plus]] instead of using `React.createClass()`. See the [[nuclide/react/]] page for general guidelines and examples.
 
 ## Transpilation
 
