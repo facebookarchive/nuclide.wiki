@@ -32,7 +32,7 @@ Basically, you should only create an Atom package if you are using an API that i
 
 Note that what we call a Node package is not traditionally what you would see on npm. Specifically, our "Node" packages can assume the global variable, atom, is present, and can leverage things like `"use babel"`.
 
-The overarching reason we are doing things this way is that the npm community is obsessed with semver and having tons of repos whereas we operate under the "one repo to rule them all" approach. If you're wondering why we don't operate the npm way, take a look at the fraction of commits that are dedicated to bumping version numbers of Atom. It's absurd. Instead, when we upgrade something, we fix all the call sites and everything moves forward together. This is why we symlink our folders rather than copy them.
+The overarching reason we are doing things this way is that the npm community strongly prefers using many repositories, each of which uses semantic versioning, whereas we operate under the "one repo to rule them all" approach. One reason we prefer this approach is because we rarely have to commit version bumps, whereas a large portion of commits to Atom merely bump a version number of one of its dependencies. Instead, when we upgrade something, we fix all the call sites and everything moves forward together. This is why we symlink our folders rather than copy them.
 
 ### Importing packages
 
