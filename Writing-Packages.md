@@ -2,7 +2,7 @@ Code in Nuclide is organized as a collection of Node/Atom packages.
 
 ## Creating a new Package
 
-Code in Nuclide is organized as a collection of Node and Atom packages. These are realized as a set of module folders within `pkg/nuclide` and `pkg/fb` in the Nuclide project (for ope-source, and Facebook-specific functionality respectively). Each has an entry point (probably `main.js`), and a `package.json` file to describe its purpose and APIs.
+Code in Nuclide is organized as a collection of Node and Atom packages. These are realized as a set of module folders within `pkg/nuclide` and `pkg/fb` in the Nuclide project (for open-source, and Facebook-specific functionality respectively). Each has an entry point (probably `main.js`), and a `package.json` file to describe its purpose and APIs.
 
 We have a handy script to create a new Node/Atom package:
 
