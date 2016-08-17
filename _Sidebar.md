@@ -9,6 +9,7 @@
 * [[Design Patterns | Design Patterns]]
 * [[Using 'inline-imports' | Requiring-code-with-'inline-imports']]
 * [[Writing Packages | Writing Packages]]
+* [[Adding a New Package Dependency | Adding-a-New-Package-Dependency]]
 * [[Package Activation | Package Activation]]
 * [[React Components | React Components]]
 * [[Remote Nuclide Services | Remote Nuclide Services]]
