@@ -2,15 +2,15 @@ The nuclide debugger uses //Chrome Dev Tools// as the client UI, and plugs into 
 
 ## Package Overview
 
-### Frontend (nuclide-debugger-atom)
+### Frontend (nuclide-debugger)
 
-Location: [[pkg/nuclide-debugger-atom/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger-atom/]]
+Location: [[pkg/nuclide-debugger/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger/]]
 
 The atom package which handles the interface and user interactions. Its core function is to load in an atom panel an iframe containing //Chrome Dev Tools// pointed at the websocket of an appropriate backend.
 
 ### Chrome Dev Tools
 
-Location: [[pkg/nuclide-debugger-atom/VendorLib/devtools/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger-atom/VendorLib/devtools/]]
+Location: [[pkg/nuclide-debugger/VendorLib/devtools/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger/VendorLib/devtools/]]
 
 Our copy of //Chrome Dev Tools// is a snapshot of the devtools directory from the Blink repo.
 
