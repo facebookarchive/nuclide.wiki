@@ -58,7 +58,7 @@ Error responses are surfaced as client JS errors.
 
   { "method": string, "params": object }
 
-The protocol as understood by our snapshot of //Chrome Dev Tools//: [[pkg/nuclide-debugger-atom/VendorLib/devtools/protocol.json | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger-atom/VendorLib/devtools/protocol.json]]
+The protocol as understood by our snapshot of //Chrome Dev Tools//: [[pkg/nuclide-debugger/VendorLib/devtools/protocol.json | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger/VendorLib/devtools/protocol.json]]
 
 #### Quirks
 
