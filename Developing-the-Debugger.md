@@ -6,37 +6,15 @@ The nuclide debugger uses //Chrome Dev Tools// as the client UI, and plugs into 
 
 Location: [[pkg/nuclide-debugger/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger/]]
 
-The atom package which handles the interface and user interactions. Its core function is to load in an atom panel an iframe containing //Chrome Dev Tools// pointed at the websocket of an appropriate backend.
-
 ### Chrome Dev Tools
+
+We are moving away from the Chrome Dev Tools to our own UI and model, but will retain loose compatibility with them until the transition is complete.
 
 Location: [[pkg/nuclide-debugger/VendorLib/devtools/ | https://github.com/facebook/nuclide/tree/master/pkg/nuclide-debugger/VendorLib/devtools/]]
 
 Our copy of //Chrome Dev Tools// is a snapshot of the devtools directory from the Blink repo.
 
-### LLDB Backend
-
-Location: [[pkg/debugger-lldb/ | https://github.com/facebook/nuclide/tree/master/pkg/debugger-lldb/]]
-
-The package exposes a service which can be called from another package to start up a debugger instance. The debugger instance is a python program which interfaces with LLDB via the python API, and with //Chrome Dev Tools// via a websocket server.
-
 ## Backend Development Tips
-
-### Developing your backend with a browser
-
-It's often faster to develop the debugger backend by running //Chrome Dev Tools// from your browser to avoid going through the Nuclide UI.
-
-1. Starting a webserver to serve the //Chrome Dev Tools// snapshot:
-
-  (cd pkg/nuclide-debugger/VendorLib/devtools/; python -m SimpleHTTPServer)
-
-2. Start the backend (here's the lldb backend, connecting to a running app named //Components//):
-
-  python pkg/nuclide-debugger-native-rpc/scripts/main.py --port=9000 -n Components
-
-3. Point your browser at your webserver, and pass the location of the websocket as url param:
-
-    http://localhost:8000/front_end/inspector.html?ws=localhost:9000/
 
 ### Protocol
 
