@@ -28,11 +28,11 @@ It's often faster to develop the debugger backend by running //Chrome Dev Tools/
 
 1. Starting a webserver to serve the //Chrome Dev Tools// snapshot:
 
-  (cd pkg/nuclide-debugger-atom/VendorLib/devtools/; python -m SimpleHTTPServer)
+  (cd pkg/nuclide-debugger/VendorLib/devtools/; python -m SimpleHTTPServer)
 
 2. Start the backend (here's the lldb backend, connecting to a running app named //Components//):
 
-  python pkg/debugger-lldb/scripts/main.py --port=9000 -n Components
+  python pkg/nuclide-debugger-native-rpc/scripts/main.py --port=9000 -n Components
 
 3. Point your browser at your webserver, and pass the location of the websocket as url param:
 
