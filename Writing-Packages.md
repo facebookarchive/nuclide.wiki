@@ -46,48 +46,31 @@ It's common for an `activate()` function to initialize a number of variables loc
 'use babel';
 /* @flow */
 
-import {CompositeDisposable} from 'atom';
+import createPackage from '../../commons-atom/createPackage';
+import UniversalDisposable from '../../commons-node/UniversalDisposable';
 
 class Activation {
-  _disposables: CompositeDisposable;
+  _disposables: UniversalDisposable;
 
   constructor(state: ?Object) {
     // Assign all fields here so they are non-nullable for
     // the lifetime of Activation.
-    this._disposables = new CompositeDisposable();
+    this._disposables = new UniversalDisposable();
   }
 
-  activate() {
-    // Do activation work here!
-  }
-
-  dispose() {
+  dispose(): void {
     this._disposables.dispose();
   }
 }
 
-var activation: ?Activation = null;
-
-export function activate(state: ?Object) {
-  if (!activation) {
-    activation = new Activation(state);
-    activation.activate();
-  }
-}
-
-export function deactivate() {
-  if (activation) {
-    activation.dispose();
-    activation = null;
-  }
-}
+export default createPackage(Activation);
 ```
 
 ## Package Do-s and Don't-s
 
 ### `activate`
 
-Do not raise events in your `activate` method. Listeners will not have had a chance to subscribe to your events until after your activate completes. If you are tempted to raise an event in your activate method, then you probably want to defer the work to [[PackageManager.onDidActivateInitialPackages | https://atom.io/docs/api/latest/PackageManager#instance-onDidActivateInitialPackages]].
+Do not raise events in your Activation constructor or `activate` method. Listeners will not have had a chance to subscribe to your events until after your activate completes. If you are tempted to raise an event in your activate method, then you probably want to defer the work to [[PackageManager.onDidActivateInitialPackages | https://atom.io/docs/api/latest/PackageManager#instance-onDidActivateInitialPackages]].
 
 In general, you should use the [[Services API | http://blog.atom.io/2015/03/25/new-services-API.html]] to communicate across Atom packages. Or move logic out of an Atom package and into a Node package, making it easier to share.
 
