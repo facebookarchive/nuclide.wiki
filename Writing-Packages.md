@@ -8,14 +8,14 @@ We have a handy script to create a new Node/Atom package:
 
 ```
 # Creates an Atom or Node Package depending on your answers to the prompts.
-~/Nuclide/scripts/dev/create_package <package-name>
+~/Nuclide/scripts/create-package.py <package-name>
 ```
 
 This will create `~/Nuclide/pkg/<package-name>` and the associated files.
 
 ## Developing a Package
 
-In general, once you have run `Nuclide/scripts/dev/setup`, you can edit `.js` files in place and use `ctrl-alt-cmd-l` to reload Atom and test your changes.
+In general, you can edit `.js` files in place and use `ctrl-alt-cmd-l` to reload Atom and test your changes.
 
 ### Differences between Atom and Node Packages
 
