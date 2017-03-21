@@ -97,6 +97,7 @@ while the right pane will contain tabs for related code files.
 | cmd-k arrow | Move the current editor to a new pane in the given direction. |
 | cmd-k cmd-arrow | Move focus to the pane in the given direction. |
 | cmd-{/} | Focus the prev/next Tab(editor) within the current pane. |
+| cmd-shift-T | Re-open the last closed tab |
 
 ## Managing Window Placement
 
