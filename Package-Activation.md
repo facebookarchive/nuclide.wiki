@@ -14,6 +14,6 @@ When using `require` to have a command invoke core logic of the package, wrap it
 
 ```js
 atom.commands.add('atom-workspace' 'your-package:command', e => {
-  require('./your-package-utils).commandMethod(e);
+  require('./your-package-utils').commandMethod(e);
 });
 ```
