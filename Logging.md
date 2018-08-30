@@ -3,7 +3,7 @@ Use the `logging` package to write debug output.
 The current log file can be found at:
 
 ```
-ls `node -p 'require("os").tmpdir()'`/nuclide-${USER}-logs/nuclide.log-`date "+%Y-%m-%d"`
+ls `node -p 'require("os").tmpdir()'`/nuclide-${USER}-logs/nuclide.log
 ```
 
 ## Introduction
